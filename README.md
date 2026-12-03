@@ -1,6 +1,6 @@
-# Spontaneous time-reversal symmetry breaking by optical-phonon lasing
+# Spontaneous selection of optical-phonon handedness in population-inverted graphene
 
-Codes for generating plots on spontaneous time-reversal symmetry breaking by optical-phonon lasing.
+Codes for generating plots on ``Spontaneous selection of optical-phonon handedness in population-inverted graphene''.
 
 The file [`calc.ipynb`](https://github.com/solihinn17/symm-break-circ-phonon/blob/main/calc.ipynb) contains the numerical codes used in the paper. To reproduce the plots without rerunning the calculations, please use [`plot.ipynb`](https://github.com/solihinn17/symm-break-circ-phonon/blob/main/plot.ipynb).
 
